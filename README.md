@@ -9,7 +9,6 @@ Projet de localisation de la Station Spatiale Internationale (ISS) en Formation 
 ## A propos
 
 Ce projet est à la base un TP réalisé dans le cadre de la formation "Développeur Web et Web Mobile" de l'<a href="https://www.eni-ecole.fr/campus/rennes/"  target="_blank" rel="noopener noreferrer">ENI de Rennes</a> qui a été complété et prolongé à des fins d'apprentissage.
-🔗 <a href="https://mathildeguedon.github.io/IssSunrise/" target="_blank" rel="noopener noreferrer">Voir le site en ligne</a>
 
 ## Fonctionnalités
 

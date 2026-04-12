@@ -17,7 +17,7 @@ function init() {
     map = L.map('map').setView([48.083328, -1.68333], 3);
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
         maxZoom: 19,
-        attribution: '&copy; <a href="http://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+        attribution: '&copy; <a href="http://www.openstreetmap.org/copyright">OpenStreetMap</a>', referrerPolicy: 'strict-origin-when-cross-origin'
     }).addTo(map);
     recupererCoordonnees();
 
@@ -60,8 +60,6 @@ let pathLine = L.polyline([], { color: 'black', weight: 1 }).addTo(map);
 async function recupererCoordonnees() {
     try {
         errorApi.innerText = "";
-        //l'utilisation d'un proxy permettant de relier la requête vers une API en HTTP au site en HTTPS est nécessaire pour éviter une erreur de "mixed content" 
-        // const responseApi = await fetch("https://corsproxy.io/?" + encodeURIComponent("http://api.open-notify.org/iss-now.json"))
         const responseApi = await fetch("http://api.open-notify.org/iss-now.json")
         const data = await responseApi.json();
         lat = data.iss_position.latitude;
