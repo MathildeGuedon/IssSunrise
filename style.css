@@ -1,0 +1,152 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    background-image: url("image/planete_terre_espace_europe_vue_nuit_eclairage_2016_mini.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: 0;
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+    align-items: center;
+    font-size: 1.5rem;
+    width: 100vw;
+}
+
+h1{
+    background-color: rgba(0, 0, 0, 0.6);
+padding: 5px 20px;
+font-size: 4rem;
+margin: 0 auto auto;
+width: 100%;
+}
+
+h2{
+    margin: 20px auto 0;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+a:hover{
+    color: rgba(255, 255, 255, 0.5);
+}
+
+#lien-iss{
+text-decoration: underline;
+margin: 20px;
+}
+
+#visualisationISS{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin: 10px;
+}
+
+#map {
+    min-height: 500px;
+    aspect-ratio: 1;
+}
+
+#infos{
+    max-width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 100px;
+}
+
+#position{
+    text-align: left;
+    width: fit-content;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+#precaution{
+    text-align: justify;
+    width: fit-content;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 20px;
+    padding: 20px;
+    font-size: 1rem;
+}
+
+section{
+    justify-content: center;
+}
+section p{
+    text-align: justify;
+    max-width: 700px;
+}
+
+.cgu-infos p {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+#adresse-hebergeur, #api-lien {text-align: left}
+
+#btnRetour{
+    padding : 20px;
+    border-radius: 30px;
+    border: none;
+    margin: 20px;
+    background-color: darkcyan;
+    box-shadow: 15px 15px 25px rgba(0, 0, 0, 0.6);
+    font-size: 1.5rem;
+}
+
+#btnRetour:hover{
+    background-color: rgb(1, 94, 94);
+}
+
+footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 30px;
+    margin: auto auto 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 5px 20px;
+    width:90%;
+}
+
+@media screen and (max-width: 750px) {
+    h1{
+        font-size: 3rem;
+    }
+    #visualisationISS{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    #map{
+        max-width:90%;
+        width: 90%;
+        /* min-height: 300px; */
+        aspect-ratio: 1;
+    }
+    #infos{
+        max-width: 90%;
+        gap: 20px;
+    }
+    #position{
+        justify-content: center;
+        margin: auto;
+}
+}
